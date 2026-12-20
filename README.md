@@ -18,6 +18,5 @@ A modern, responsive Netflix-inspired streaming platform UI built with **React**
 - **Build Tool:** Vite
 - **Styling:** Tailwind CSS v4
 - **Icons:** Lucide React
-- ## 🚀 Getting Started
 
 # open using link: https://sensational-hamster-31d45c.netlify.app/
